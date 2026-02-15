@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="https://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    	   https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+    
+     	<bean class = "com.springCore.autowiring.Address" name = "address">
+     	
+     		<property name="street" value = "gandhi road "/>	
+     		<property name="city" value = "vapi"/>
+     			
+     	</bean>
+     	
+     	<bean class = "com.springCore.autowiring.Address" name = "address1">
+     	
+     		<property name="street" value = "Patel road "/>	
+     		<property name="city" value = "Silvassa"/>
+     			
+     	</bean>
+     	
+     	 <bean class = "com.springCore.autowiring.Employee" name ="emp1" autowire="byName"/> 
+     	 <!-- <bean class = "com.springCore.autowiring.Employee" name ="emp1" autowire="byType"/>  -->
+     	 <!-- <bean class = "com.springCore.autowiring.Employee" name ="emp1" autowire="constructor"/>   -->
+        </beans>
+        
+        

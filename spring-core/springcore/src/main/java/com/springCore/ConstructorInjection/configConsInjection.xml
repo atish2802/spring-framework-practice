@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="https://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+        
+        <bean class = "com.springCore.ConstructorInjection.Certificate" name = "Certificate">
+        
+        	<constructor-arg value = "Full Stack Devloper"/>
+        	
+        </bean>
+        
+        <bean class = "com.springCore.ConstructorInjection.Person" name = "Person">
+
+        	<constructor-arg>
+        		<value>Bhavesh</value>
+        	</constructor-arg>
+        	
+        	<constructor-arg value = "101" type = "int" />
+        	
+        	<constructor-arg ref="Certificate"/>
+        
+        </bean>
+        
+        <bean class = "com.springCore.ConstructorInjection.Addition" name = "addition">
+        	<constructor-arg value = "12" type ="int" index = "1" />
+        	
+        	<constructor-arg value = "17" type = "int" index = "0"/>
+        
+        </bean>
+        
+        
+    </beans>    

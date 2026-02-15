@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="https://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    	   https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+    
+     	<!-- <context:anotation-config/>  -->
+       <bean class ="com.springCore.LifeCycle.Samosa" name = "s1" init-method = "init" destroy-method = "destroy" >
+        	<property name="price" value = "10"/>
+        </bean>
+        
+        
+        <bean class = "com.springCore.LifeCycle.Pepsi" name = "pepsi">
+        	<property name="price" value = "15"/>
+        </bean>
+        
+      
+        
+        <bean class = "com.springCore.LifeCycle.Student" name = "student">
+        	<property name="subject" value ="English"/>
+        </bean>
+        
+        </beans>
+        
+        

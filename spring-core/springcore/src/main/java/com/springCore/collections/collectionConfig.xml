@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="https://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<!-- This is Bean -->
+
+	<bean class="com.springCore.collections.Employee" name="emp1">
+		<property name="name" value = "Atish"/> 
+		
+		<property name="phones">
+		<list>
+			<value>12345678</value>
+			<value>12345679</value>
+			<value>12345677</value>
+			<value>12345676</value>
+			<value>12345675</value>
+			<value>12345674</value>
+			<value>12345673</value>
+		</list>
+		</property>
+		
+		<property name="addresses">
+		<set>
+			<value>Vapi</value>
+			<value>Daman</value>
+			<value>Sulpad</value>
+			<value>Dadara</value>
+			<value>Silvassa</value>
+			<value>Kalyan</value>
+		</set>
+		</property>
+		
+		<property name="courses">
+		<map>
+			<entry key = "Java" value = "2 months"/>
+			<entry key = "Python" value = "3 months"/>
+			<entry key = "Go" value = "5 months"/>
+			<entry key = "C++" value = "2.7 months"/>
+		</map>
+		</property>
+		
+		
+		<property name="prop">
+			<props>
+				<prop key="name">Samadhan</prop>
+				<prop key="Greet">Good Morning, </prop>
+			</props>
+		</property>
+	</bean>
+	
+		
+
+</beans>

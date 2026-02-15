@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="https://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xmlns:util="http://www.springframework.org/schema/util"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context
+        https://www.springframework.org/schema/context/spring-context.xsd
+         http://www.springframework.org/schema/util
+        https://www.springframework.org/schema/util/spring-util.xsd">
+
+	<util:list list-class="java.util.LinkedList" id = "friendsList">
+		<value>Aman</value>
+		<value>Ajay</value>
+		<value>Bhavin</value>
+		<value>jayesh</value>
+		<value>Tushar</value>
+		<value>Jagdish</value>
+	
+	</util:list>
+	
+	<util:map map-class="java.util.HashMap" id = "courseFees">
+		<entry key ="Python" value ="3000"/>
+		<entry key ="Java" value ="5000"/>
+		<entry key ="C++" value ="4000"/>
+		<entry key ="javaScript" value ="6500"/>
+		<entry key ="HTLM/CSS" value ="3000"/>
+		
+	</util:map>
+	
+	<bean class = "com.springCore.standalon.collection.Person" name ="person1">
+		 <!-- <property name="friends">
+			<ref bean= "friendsList"/> 
+			</property>--> 
+			
+			<property name="friends" ref = "friendsList"/>
+			<property name="fees" ref = "courseFees"></property>
+	</bean>
+	
+	
+
+</beans>
